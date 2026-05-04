@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#475c6c">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kopi Nusantara"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#f7efd3"
+        android:padding="16dp"
+        android:background="#3a4f5c"/>
+
+    <!-- Filter Kategori -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnAll"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="All"
+                android:textSize="12sp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#cd8b62"
+                android:textColor="#f7efd3"/>
+
+            <Button
+                android:id="@+id/btnCoffee"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Coffee"
+                android:textSize="12sp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#8a8583"
+                android:textColor="#f7efd3"/>
+
+            <Button
+                android:id="@+id/btnNonCoffee"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Non-Coffee"
+                android:textSize="12sp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#8a8583"
+                android:textColor="#f7efd3"/>
+
+            <Button
+                android:id="@+id/btnSnack"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Snack"
+                android:textSize="12sp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#8a8583"
+                android:textColor="#f7efd3"/>
+
+            <Button
+                android:id="@+id/btnDessert"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Dessert"
+                android:textSize="12sp"
+                android:backgroundTint="#8a8583"
+                android:textColor="#f7efd3"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Grid Produk -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvProducts"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp"/>
+
+</LinearLayout>

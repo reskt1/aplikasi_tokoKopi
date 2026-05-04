@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#eed7a1"
+    android:padding="8dp"
+    android:layout_margin="6dp">
+
+    <!-- Gambar Produk -->
+    <ImageView
+        android:id="@+id/imgProduct"
+        android:layout_width="150dp"
+        android:layout_height="120dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_launcher_background"/>
+
+    <!-- Nama Produk -->
+    <TextView
+        android:id="@+id/tvProductName"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="Nama Produk"
+        android:textStyle="bold"
+        android:textColor="#475c6c"
+        android:textSize="13sp"
+        android:layout_marginTop="6dp"/>
+
+    <!-- Harga -->
+    <TextView
+        android:id="@+id/tvProductPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="IDR 25.000"
+        android:textColor="#cd8b62"
+        android:textSize="12sp"
+        android:layout_marginTop="2dp"/>
+
+    <!-- Tombol Add to Cart -->
+    <Button
+        android:id="@+id/btnAddToCart"
+        android:layout_width="150dp"
+        android:layout_height="32dp"
+        android:text="Add to Cart"
+        android:textSize="11sp"
+        android:backgroundTint="#475c6c"
+        android:textColor="#f7efd3"
+        android:layout_marginTop="6dp"/>
+
+</LinearLayout>
